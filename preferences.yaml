@@ -1,0 +1,10 @@
+# TailorMyResume — Preferences
+
+template: professional
+output_formats:
+  - pdf
+
+max_experience_bullets: 9
+max_projects: 3
+include_summary: true
+include_skills: true

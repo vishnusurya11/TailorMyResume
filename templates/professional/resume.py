@@ -1,0 +1,43 @@
+"""
+Professional resume template — styling constants.
+Navy accent, Calibri/Inter fonts, single-column ATS-friendly layout.
+"""
+
+# Page setup (Letter: 612 x 792 points)
+PAGE_WIDTH = 612
+PAGE_HEIGHT = 792
+MARGIN_LEFT = 50
+MARGIN_RIGHT = 50
+MARGIN_TOP = 44
+MARGIN_BOTTOM = 40
+CONTENT_WIDTH = PAGE_WIDTH - MARGIN_LEFT - MARGIN_RIGHT
+
+# Colors (R, G, B as 0–1 floats)
+BLACK = (0, 0, 0)
+NAVY = (0.102, 0.227, 0.361)        # #1a3a5c
+DARK_GRAY = (0.18, 0.18, 0.18)
+MED_GRAY = (0.38, 0.38, 0.38)
+LINE_GRAY = (0.72, 0.72, 0.72)
+ACCENT = (0.082, 0.196, 0.329)      # #153254
+
+# Font sizes
+NAME_SIZE = 24
+TAGLINE_SIZE = 10.5
+CONTACT_SIZE = 9.2
+SECTION_HEADER_SIZE = 12
+COMPANY_SIZE = 10.5
+TEAM_SIZE = 9.5
+TEAM_DESC_SIZE = 8.5
+BODY_SIZE = 9.3
+SKILL_LABEL_SIZE = 9
+SKILL_VALUE_SIZE = 9
+PROJECT_TITLE_SIZE = 10
+PROJECT_TECH_SIZE = 8.5
+EDU_SIZE = 9.5
+
+# Spacing
+LINE_SPACING = 1.38
+SECTION_GAP = 10
+BULLET_INDENT = 12
+BULLET_TEXT_INDENT = 22
+SKILL_LABEL_WIDTH = 125

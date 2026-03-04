@@ -1,0 +1,15 @@
+[project]
+name = "tailormyresume"
+version = "0.1.0"
+description = "AI-powered resume and cover letter tailoring tool"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+    "python-docx>=1.1.0",
+]
+
+[project.scripts]
+generate-resume = "src.resume_builder:main"
+generate-cover-letter = "src.cover_letter_builder:main"

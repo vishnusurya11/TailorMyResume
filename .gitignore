@@ -1,0 +1,27 @@
+# Personal data — NEVER commit these
+.env
+profile/
+output/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+*.swp
+~$*
+~WRL*
+.vscode/
+.idea/
+
+# Python / uv
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Legacy
+*.docx
+*.tmp
+*.bak

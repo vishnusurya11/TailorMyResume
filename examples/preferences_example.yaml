@@ -1,0 +1,21 @@
+# TailorMyResume — Preferences
+# Copy to preferences.yaml in the project root and customize.
+
+# Template to use (folder name in templates/)
+template: professional
+
+# Which formats to generate
+output_formats:
+  - pdf
+  # - docx               # Uncomment to also generate DOCX
+
+# Styling overrides (optional — template defaults used if omitted)
+# accent_color: "#1a3a5c"
+# font_family: calibri    # calibri (Windows) or inter (bundled fallback)
+# page_size: letter        # letter or a4
+
+# Resume structure preferences
+max_experience_bullets: 9   # Max bullets per job/team section
+max_projects: 3             # Max personal projects to include
+include_summary: true
+include_skills: true
